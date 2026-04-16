@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local temporary outputs
+outputs/tmp/
+outputs/cache/
+
+# Large raw/source files that should not live in the repo
+*.zip
+*.pdf
+*.docx
+*.xlsx
+*.pptx
